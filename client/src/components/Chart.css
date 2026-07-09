@@ -1,0 +1,152 @@
+/* Custom SVG Chart Styles */
+
+.bar-chart-container {
+  width: 100%;
+  padding: 16px 0;
+}
+
+.bar-chart-grid {
+  display: flex;
+  justify-content: space-around;
+  align-items: flex-end;
+  height: 200px;
+  border-bottom: 2px solid var(--border-color);
+  padding-bottom: 8px;
+}
+
+.bar-column {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+  flex: 1;
+  max-width: 50px;
+}
+
+.bar-track {
+  width: 28px;
+  height: 160px;
+  background-color: var(--bg-secondary);
+  border-radius: 6px;
+  position: relative;
+  overflow: hidden;
+}
+
+.bar-fill {
+  width: 100%;
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  border-radius: 4px;
+  display: flex;
+  align-items: flex-start;
+  justify-content: center;
+  padding-top: 4px;
+  transition: height var(--transition-slow);
+  cursor: pointer;
+}
+
+.bar-fill:hover {
+  filter: brightness(1.1);
+  transform: scaleY(1.02);
+}
+
+.bar-value {
+  font-size: 0.65rem;
+  font-weight: 700;
+  color: #ffffff;
+  writing-mode: vertical-rl;
+  text-orientation: mixed;
+  margin-top: 4px;
+}
+
+.bar-label {
+  font-size: 0.75rem;
+  font-weight: 700;
+  color: var(--text-secondary);
+}
+
+/* Stream Specific Colors */
+.bar-mpc { background: linear-gradient(to top, #2563eb, #3b82f6); }
+.bar-bipc { background: linear-gradient(to top, #059669, #10b981); }
+.bar-mec { background: linear-gradient(to top, #6d28d9, #8b5cf6); }
+.bar-cec { background: linear-gradient(to top, #d97706, #fbbf24); }
+.bar-hec { background: linear-gradient(to top, #db2777, #ec4899); }
+.bar-diploma { background: linear-gradient(to top, #ea580c, #f97316); }
+.bar-iti { background: linear-gradient(to top, #4b5563, #6b7280); }
+
+/* Donut Chart Styling */
+.donut-chart-container {
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+  flex-wrap: wrap;
+  gap: 24px;
+  padding: 16px 0;
+}
+
+.donut-svg-wrapper {
+  position: relative;
+  width: 160px;
+  height: 160px;
+}
+
+.donut-svg {
+  transform: rotate(-90deg);
+  border-radius: 50%;
+}
+
+.donut-center-label {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  text-align: center;
+}
+
+.donut-total-count {
+  font-family: var(--font-display);
+  font-size: 1.6rem;
+  font-weight: 800;
+  color: var(--text-primary);
+  line-height: 1;
+}
+
+.donut-total-text {
+  font-size: 0.7rem;
+  font-weight: 600;
+  color: var(--text-muted);
+  text-transform: uppercase;
+}
+
+.donut-legend {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  min-width: 180px;
+}
+
+.legend-item {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 0.85rem;
+}
+
+.legend-dot {
+  width: 12px;
+  height: 12px;
+  border-radius: 4px;
+  flex-shrink: 0;
+}
+
+.legend-label {
+  font-weight: 600;
+  color: var(--text-secondary);
+  flex: 1;
+}
+
+.legend-value {
+  font-weight: 700;
+  color: var(--text-primary);
+}

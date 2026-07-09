@@ -1,0 +1,14 @@
+{
+  "name": "career-compass",
+  "version": "1.0.0",
+  "description": "AI-Powered Career Guidance Platform",
+  "scripts": {
+    "install-all": "npm install && cd client && npm install && cd ../server && npm install",
+    "server": "cd server && npm start",
+    "client": "cd client && npm run dev",
+    "dev": "concurrently \"npm run server\" \"npm run client\""
+  },
+  "dependencies": {
+    "concurrently": "^8.2.2"
+  }
+}

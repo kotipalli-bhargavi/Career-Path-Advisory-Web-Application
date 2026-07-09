@@ -1,0 +1,140 @@
+.timeline-planner {
+  margin-top: 24px;
+}
+
+.timeline-title {
+  font-size: 1.2rem;
+  margin-bottom: 6px;
+}
+
+.timeline-desc {
+  font-size: 0.85rem;
+  color: var(--text-secondary);
+  margin-bottom: 24px;
+}
+
+.timeline-list {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 24px;
+  padding-left: 8px;
+}
+
+.no-steps-text {
+  font-size: 0.9rem;
+  color: var(--text-muted);
+  text-align: center;
+  padding: 16px 0;
+}
+
+.timeline-item {
+  display: flex;
+  gap: 16px;
+  min-height: 64px;
+}
+
+.timeline-marker-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.timeline-marker {
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  border: 2px solid var(--border-color);
+  background-color: var(--bg-primary);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: transparent;
+  cursor: pointer;
+  outline: none;
+  transition: all var(--transition-fast);
+  z-index: 2;
+}
+
+.timeline-marker:hover {
+  border-color: var(--primary);
+  color: var(--primary-hover);
+}
+
+.marker-completed {
+  background-color: var(--success);
+  border-color: var(--success);
+  color: #ffffff !important;
+}
+
+.timeline-line {
+  width: 2px;
+  flex-grow: 1;
+  background-color: var(--border-color);
+  margin: 4px 0;
+}
+
+.timeline-item.completed .timeline-line {
+  background-color: var(--success);
+}
+
+.timeline-content {
+  flex: 1;
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  padding-top: 2px;
+}
+
+.timeline-step-text {
+  font-size: 0.95rem;
+  font-weight: 600;
+  color: var(--text-secondary);
+  cursor: pointer;
+  transition: color var(--transition-fast);
+}
+
+.timeline-step-text:hover {
+  color: var(--primary);
+}
+
+.completed .timeline-step-text {
+  color: var(--text-muted);
+  text-decoration: line-through;
+}
+
+.timeline-delete-btn {
+  background: transparent;
+  border: none;
+  color: var(--text-muted);
+  cursor: pointer;
+  opacity: 0;
+  transition: all var(--transition-fast);
+  padding: 2px;
+}
+
+.timeline-item:hover .timeline-delete-btn {
+  opacity: 1;
+}
+
+.timeline-delete-btn:hover {
+  color: var(--danger);
+}
+
+.timeline-add-form {
+  display: flex;
+  gap: 12px;
+}
+
+.timeline-input {
+  flex: 1;
+}
+
+.timeline-btn {
+  flex-shrink: 0;
+}
+
+@media (max-width: 600px) {
+  .timeline-add-form {
+    flex-direction: column;
+  }
+}
